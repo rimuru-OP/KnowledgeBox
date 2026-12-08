@@ -1,5 +1,6 @@
 from fastapi import FastAPI
 from app.routes.documents import router as document_router
+from app.routes.chat import router as chat_router
 
 app = FastAPI(
     title = "KnowledgeBox",
@@ -7,6 +8,7 @@ app = FastAPI(
     version="1.0.0"
 )
 app.include_router(document_router)
+app.include_router(chat_router)
 
 @app.get("/")
 def home():
