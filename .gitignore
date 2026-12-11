@@ -15,6 +15,7 @@ venv/
 
 # ChromaDB
 chroma_db/
+chromadb/
 *.sqlite3
 
 # Frontend
